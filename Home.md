@@ -2,4 +2,4 @@
 
 ## Privacy Policy
 
-[Privacy Policy](pp)
+[Privacy Policy](Privacy-Policy)
